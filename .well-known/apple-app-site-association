@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [
+      { "appIDs": ["XR5N2QZ33L.jp.con-nect.walkvoice"], "components": [{ "/": "/w/*" }] },
+      { "appIDs": ["XR5N2QZ33L.jp.con-nect.carnavi"], "components": [{ "/": "/c/*" }] }
+    ]
+  }
+}
